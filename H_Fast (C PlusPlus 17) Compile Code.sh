@@ -1,0 +1,1 @@
+g++ -O3 -march=native -std=c++17 h_fast.cpp -o h_fast && ./h_fast

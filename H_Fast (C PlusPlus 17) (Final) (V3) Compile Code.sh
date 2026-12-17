@@ -1,0 +1,1 @@
+g++ -O3 -march=native -Wall -Wextra -Wpedantic -std=c++17 h_fast_final.cpp -o h_fast_final && ./h_fast_final

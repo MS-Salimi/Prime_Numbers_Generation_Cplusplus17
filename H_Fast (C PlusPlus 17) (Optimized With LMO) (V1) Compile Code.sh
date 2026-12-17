@@ -1,0 +1,1 @@
+g++ -O3 -march=native -std=c++17 h_fast_lmo.cpp -o h_fast_lmo && ./h_fast_lmo
